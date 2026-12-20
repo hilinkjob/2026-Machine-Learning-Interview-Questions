@@ -1,0 +1,116 @@
+{
+ "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
+ "generated_at": "2026-12-19",
+ "roles": {
+  "ml": {
+   "name": "Machine Learning & AI (ML)",
+   "slug": "ml"
+  }
+ },
+ "questions": [
+  {
+   "id": "ml-01",
+   "role": "ml",
+   "company": "Google",
+   "track": "Machine Learning Engineer",
+   "round": "ML System Design",
+   "question": "Design a real-time recommendation system; expect probes on cold start, monitoring and model iteration, latency optimization (caching, near-line serving) and the latency vs. accuracy tradeoff.",
+   "related_guide": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+   "related_guide_match": "company+role",
+   "source_url": "https://prachub.com/interview-experiences/google-machine-learning-engineer-interview-experience-rejected-at-the-ml-system-design-round",
+   "source_title": "Google Machine Learning Engineer Interview Experience - PracHub",
+   "date_added": "Dec 17"
+  },
+  {
+   "id": "ml-02",
+   "role": "ml",
+   "company": "OpenAI",
+   "track": "Machine Learning Engineer",
+   "round": "ML Coding",
+   "question": "Point light source hitting a 1D plane: write a random sampler for landing points, compare the sampled distribution with the given theoretical PDF, then recover the light source position from samples (maximum log-likelihood).",
+   "related_guide": "https://www.linkjob.ai/interview-questions/openai-ml-interview/",
+   "related_guide_match": "company+role",
+   "source_url": "https://prachub.com/interview-experiences/openai-machine-learning-engineer-interview-experience-ml-coding-with-math-reasoning-and-a-rectangle-grid-undo-problem",
+   "source_title": "OpenAI Machine Learning Engineer Interview Experience - PracHub",
+   "date_added": "Dec 16"
+  },
+  {
+   "id": "ml-03",
+   "role": "ml",
+   "company": "OpenAI",
+   "track": "Machine Learning Engineer",
+   "round": "Coding",
+   "question": "Maintain a 2D grid of rectangles with IDs: add and query how many rectangles cover a cell; support replace/delete; make queries O(1); implement undo; delete all rectangles covering a point with a single undo restoring the batch.",
+   "related_guide": "https://www.linkjob.ai/interview-questions/openai-coding-interview/",
+   "related_guide_match": "company",
+   "source_url": "https://prachub.com/interview-experiences/openai-machine-learning-engineer-interview-experience-ml-coding-with-math-reasoning-and-a-rectangle-grid-undo-problem",
+   "source_title": "OpenAI Machine Learning Engineer Interview Experience - PracHub",
+   "date_added": "Dec 15"
+  },
+  {
+   "id": "ml-04",
+   "role": "ml",
+   "company": "OpenAI",
+   "track": "Machine Learning Engineer / SWE",
+   "round": "ML Coding",
+   "question": "Find noisy annotators and retrain a classifier without them (technical screen).",
+   "related_guide": "https://www.linkjob.ai/interview-questions/openai-ml-interview/",
+   "related_guide_match": "company+role",
+   "source_url": "https://landthelab.com/blog/openai-interview-prep",
+   "source_title": "The 12 coding questions OpenAI keeps asking - Land the Lab",
+   "date_added": "Dec 14"
+  },
+  {
+   "id": "ml-05",
+   "role": "ml",
+   "company": "Anthropic",
+   "track": "Machine Learning Engineer",
+   "round": "ML Debugging / Safety",
+   "question": "A conversational AI model usually gives overly confident but factually wrong answers in high-risk contexts during internal testing. How would you investigate and mitigate the problem?",
+   "related_guide": "https://www.linkjob.ai/interview-questions/anthropic-interview-questions/",
+   "related_guide_match": "company",
+   "source_url": "https://www.tryexponent.com/guides/anthropic-machine-learning-engineer-interview/experiences",
+   "source_title": "Anthropic Machine Learning Engineer Interview Experiences - Aced (Exponent)",
+   "date_added": "Dec 14"
+  },
+  {
+   "id": "ml-06",
+   "role": "ml",
+   "company": "Apple",
+   "track": "Machine Learning Engineer",
+   "round": "ML System Design",
+   "question": "Deploy a real-time computer-vision model on an iPhone: the PyTorch model is ~150MB and inference takes ~200ms; you need something closer to 30ms. How do you get there?",
+   "related_guide": "https://www.linkjob.ai/interview-questions/apple-machine-learning-interview/",
+   "related_guide_match": "company+role+topic",
+   "source_url": "https://www.linkjob.ai/interview-questions/apple-machine-learning-interview/",
+   "source_title": "How I Passed the Apple Machine Learning Interview (Linkjob AI guide listing reported questions)",
+   "date_added": "Dec 13"
+  },
+  {
+   "id": "ml-07",
+   "role": "ml",
+   "company": "Tesla",
+   "track": "Senior Machine Learning Engineer",
+   "round": "Coding & ML",
+   "question": "Construct a binary tree from its preorder and inorder traversals (coding round with careful index bookkeeping), paired with an ML deep dive defending past model design decisions, evaluation methodology, and measured production results.",
+   "related_guide": "https://www.linkjob.ai/interview-questions/tesla-software-engineer-interview/",
+   "related_guide_match": "company (SWE guide)",
+   "source_url": "https://www.interviewquery.com/guides/tesla-ml-engineer/experiences/39188",
+   "source_title": "Tesla ML Engineer interview experience (October 2026) - Interview Query",
+   "date_added": "Dec 18"
+  },
+  {
+   "id": "ml-08",
+   "role": "ml",
+   "company": "NVIDIA",
+   "track": "Senior Software Engineer, LLM Applications",
+   "round": "ML System Design",
+   "question": "Design a distributed training system for a trillion-parameter language model, covering GPU utilization, parallelism strategies (data, tensor, pipeline), memory bottlenecks, and compute efficiency under the hood.",
+   "related_guide": "https://www.linkjob.ai/interview-questions/nvidia-deep-learning-interview/",
+   "related_guide_match": "company+topic",
+   "source_url": "https://www.aced.io/guides/nvidia-software-engineer-interview/experiences",
+   "source_title": "Nvidia Software Engineer Interview Experiences (2026) - Aced",
+   "date_added": "Dec 19"
+  }
+ ]
+}
