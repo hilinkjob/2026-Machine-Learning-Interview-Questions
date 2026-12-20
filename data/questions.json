@@ -1,6 +1,6 @@
 {
  "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
- "generated_at": "2026-12-19",
+ "generated_at": "2026-12-20",
  "roles": {
   "ml": {
    "name": "Machine Learning & AI (ML)",
@@ -111,6 +111,19 @@
    "source_url": "https://www.aced.io/guides/nvidia-software-engineer-interview/experiences",
    "source_title": "Nvidia Software Engineer Interview Experiences (2026) - Aced",
    "date_added": "Dec 19"
+  },
+  {
+   "id": "ml-09",
+   "role": "ml",
+   "company": "Upstart",
+   "track": "Applied Scientist",
+   "round": "Simulation / Coding",
+   "question": "Book genre rating simulation: a system with 10 genres picks one genre each day, and a provided function returns a rating drawn from a normal distribution (clipped to 0-10) whose parameters are unknown for each genre. Task 1: over N = 1000 days, compute the cumulative total of the ratings drawn and maintain each genre's pick count and average rating. Task 2: choose a strategy that maximizes the cumulative rating over the 1000 days, then write a Monte Carlo simulation to check it.",
+   "related_guide": null,
+   "related_guide_match": null,
+   "source_url": "https://prachub.com/interview-experiences/upstart-applied-scientist-interview-experience-a-book-genre-rating-simulation-and-a-quick-rejection",
+   "source_title": "Upstart Applied Scientist Interview Experience: A Book Genre Rating Simulation and a Quick Rejection | PracHub",
+   "date_added": "Dec 20"
   }
  ]
 }
