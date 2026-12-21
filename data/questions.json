@@ -1,6 +1,6 @@
 {
  "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
- "generated_at": "2026-12-20",
+ "generated_at": "2026-12-21",
  "roles": {
   "ml": {
    "name": "Machine Learning & AI (ML)",
@@ -124,6 +124,32 @@
    "source_url": "https://prachub.com/interview-experiences/upstart-applied-scientist-interview-experience-a-book-genre-rating-simulation-and-a-quick-rejection",
    "source_title": "Upstart Applied Scientist Interview Experience: A Book Genre Rating Simulation and a Quick Rejection | PracHub",
    "date_added": "Dec 20"
+  },
+  {
+   "id": "ml-10",
+   "role": "ml",
+   "company": "Apple",
+   "track": "Machine Learning Engineer (New Grad)",
+   "round": "Technical Screen + Onsite",
+   "question": "Video computer vision loop: in the technical screen, check whether a node exists in a complete binary tree and then count the nodes, with O(log n) and O(log^2 n) approaches expected. Onsite problems included generating random points, applying a simple scaling and translation, and fitting a plane to the points; given a camera's intrinsic and extrinsic parameters, deciding whether the camera can see a 3D point; serializing and deserializing a binary tree; implementing 3D Gaussian Splatting rasterization, including sorting and calculating the opacity at a pixel; and a product design question on how to use Apple products to figure out what size shoes someone wears.",
+   "related_guide": "https://www.linkjob.ai/interview-questions/apple-machine-learning-interview/",
+   "related_guide_match": "company+role",
+   "source_url": "https://prachub.com/interview-experiences/apple-new-grad-machine-learning-engineer-interview-experience-seven-video-computer-vision-interviews-with-barely-a-break",
+   "source_title": "Apple New Grad Machine Learning Engineer Interview Experience: Seven Video Computer Vision Interviews With Barely a Break | PracHub",
+   "date_added": "Dec 21"
+  },
+  {
+   "id": "ml-11",
+   "role": "ml",
+   "company": "Upstart",
+   "track": "Applied Scientist",
+   "round": "Technical Screen",
+   "question": "Particle decay: each of 100 independent particles has a 1/2 chance of decaying each day. Compute the probability that at least one particle is still present after ten days, then write code to simulate it. Follow-up: the daily decay probability is a random variable drawn from U(0, 1), shared by all particles and redrawn each day. Does the probability that at least one particle survives ten days go up or down? Then code that simulation too.",
+   "related_guide": null,
+   "related_guide_match": null,
+   "source_url": "https://prachub.com/interview-experiences/upstart-applied-scientist-interview-experience-what-happens-when-100-particles-share-a-random-daily-decay-probability",
+   "source_title": "Upstart Applied Scientist Interview Experience: What Happens When 100 Particles Share a Random Daily Decay Probability? | PracHub",
+   "date_added": "Dec 21"
   }
  ]
 }
