@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -163,6 +163,19 @@
       "source_url": "https://prachub.com/interview-experiences/zoox-machine-learning-engineer-interview-experience-phone-screen-with-ml-fundamentals-and-vectorized-pytorch",
       "source_title": "Zoox Machine Learning Engineer Interview Experience: Phone Screen With ML Fundamentals and Vectorized PyTorch | PracHub",
       "date_added": "Dec 22"
+    },
+    {
+      "id": "ml-13",
+      "role": "ml",
+      "company": "LinkedIn",
+      "track": "Senior Machine Learning Engineer",
+      "round": "ML System Design",
+      "question": "Design an ad recommendation system for LinkedIn. In the hiring manager round, explain how to use LLMs to improve an existing traditional multi-stage ranking system, including follow-ups on reducing memory, latency, and cost for generative recommendation.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/linkedin-senior-machine-learning-engineer-interview-experience-ads-system-design-coding-with-ai-and-an-ml-fundamentals-round",
+      "source_title": "LinkedIn Senior Machine Learning Engineer Interview Experience: Ads System Design, Coding with AI and an ML Fundamentals Round | PracHub",
+      "date_added": "Dec 23"
     }
   ]
 }
