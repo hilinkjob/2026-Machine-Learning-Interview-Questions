@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -176,6 +176,19 @@
       "source_url": "https://prachub.com/interview-experiences/linkedin-senior-machine-learning-engineer-interview-experience-ads-system-design-coding-with-ai-and-an-ml-fundamentals-round",
       "source_title": "LinkedIn Senior Machine Learning Engineer Interview Experience: Ads System Design, Coding with AI and an ML Fundamentals Round | PracHub",
       "date_added": "Dec 23"
+    },
+    {
+      "id": "ml-14",
+      "role": "ml",
+      "company": "Roblox",
+      "track": "Machine Learning Engineer",
+      "round": "ML Coding & System Design",
+      "question": "ML coding and system design loop: (1) predict airfare prices using pandas and scikit-learn, where the initial data analysis step must pass unit tests before model training; (2) explain overfitting and CNNs, then design an ML system for safety moderation.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/roblox-software-engineer-interview/",
+      "related_guide_match": "company (SWE guide)",
+      "source_url": "https://prachub.com/interview-experiences/roblox-machine-learning-engineer-interview-experience-ml-coding-safety-moderation-design-and-team-match",
+      "source_title": "Roblox Machine Learning Engineer Interview Experience: ML Coding, Safety Moderation Design and Team Match | PracHub",
+      "date_added": "Dec 24"
     }
   ]
 }
