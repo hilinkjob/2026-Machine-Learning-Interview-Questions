@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -189,6 +189,19 @@
       "source_url": "https://prachub.com/interview-experiences/roblox-machine-learning-engineer-interview-experience-ml-coding-safety-moderation-design-and-team-match",
       "source_title": "Roblox Machine Learning Engineer Interview Experience: ML Coding, Safety Moderation Design and Team Match | PracHub",
       "date_added": "Dec 24"
+    },
+    {
+      "id": "ml-15",
+      "role": "ml",
+      "company": "Apple",
+      "track": "Machine Learning Engineer",
+      "round": "Onsite (System Design / Coding / Agentic AI)",
+      "question": "Agentic AI virtual onsite: (1) design an agentic AI system to process a real-time data stream; (2) implement an LRU cache (with Python OrderedDict, LFU follow-up, and CAP theorem discussion); and (3) answer agentic design questions (when to use multi-agent systems, RAG vs. regex, long-context handling, context assembly) followed by designing ChatGPT.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/apple-machine-learning-interview/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/apple-machine-learning-engineer-interview-experience-agentic-ai-virtual-onsite-rejected",
+      "source_title": "Apple Machine Learning Engineer Interview Experience: Agentic AI Virtual Onsite, Rejected | PracHub",
+      "date_added": "Dec 25"
     }
   ]
 }
