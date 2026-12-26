@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -202,6 +202,19 @@
       "source_url": "https://prachub.com/interview-experiences/apple-machine-learning-engineer-interview-experience-agentic-ai-virtual-onsite-rejected",
       "source_title": "Apple Machine Learning Engineer Interview Experience: Agentic AI Virtual Onsite, Rejected | PracHub",
       "date_added": "Dec 25"
+    },
+    {
+      "id": "ml-16",
+      "role": "ml",
+      "company": "Uber",
+      "track": "Machine Learning Engineer",
+      "round": "Virtual Onsite (Coding / Algorithms / ML System Design)",
+      "question": "Virtual onsite loop: (1) count distinct travelers for each consecutive 3-city destination triplet from an unordered trip log (with follow-up when the log exceeds memory using sharding/MapReduce); (2) implement a random 3x9 bingo card generator with 5 numbers per row, at least one non-zero cell per column, and column-specific number ranges; and (3) design an ML system to predict ride-hailing trip duration from offline trip history and noisy real-time GPS updates every 3 seconds.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/uber-coding-interview/",
+      "related_guide_match": "company (coding guide)",
+      "source_url": "https://prachub.com/interview-experiences/uber-machine-learning-engineer-interview-experience-virtual-onsite-with-a-trip-log-coding-round-and-a-bingo-card-generator",
+      "source_title": "Uber Machine Learning Engineer Interview Experience: Virtual Onsite with a Trip Log Coding Round and a Bingo Card Generator | PracHub",
+      "date_added": "Dec 26"
     }
   ]
 }
