@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -215,6 +215,19 @@
       "source_url": "https://prachub.com/interview-experiences/uber-machine-learning-engineer-interview-experience-virtual-onsite-with-a-trip-log-coding-round-and-a-bingo-card-generator",
       "source_title": "Uber Machine Learning Engineer Interview Experience: Virtual Onsite with a Trip Log Coding Round and a Bingo Card Generator | PracHub",
       "date_added": "Dec 26"
+    },
+    {
+      "id": "ml-17",
+      "role": "ml",
+      "company": "Pinterest",
+      "track": "Machine Learning Engineer",
+      "round": "Technical Screen (Coding / ML Fundamentals)",
+      "question": "One-hour phone screen: (1) given a dictionary mapping group ids to elements (an element can appear in several groups), write a class that tells whether two elements are connected directly or through chains of shared groups; and (2) ML basics: explain bias vs. variance, whether vanishing gradients are more likely in shallow or later layers, and what logistic regression is.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/pinterest-codesignal-prep-experience-strategies-2025/",
+      "related_guide_match": "company (coding assessment guide)",
+      "source_url": "https://prachub.com/interview-experiences/pinterest-machine-learning-engineer-interview-experience-phone-screen-with-a-group-and-element-connectivity-problem",
+      "source_title": "Pinterest Machine Learning Engineer Interview Experience: Phone Screen with a Group and Element Connectivity Problem | PracHub",
+      "date_added": "Dec 27"
     }
   ]
 }
