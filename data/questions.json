@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -228,6 +228,19 @@
       "source_url": "https://prachub.com/interview-experiences/pinterest-machine-learning-engineer-interview-experience-phone-screen-with-a-group-and-element-connectivity-problem",
       "source_title": "Pinterest Machine Learning Engineer Interview Experience: Phone Screen with a Group and Element Connectivity Problem | PracHub",
       "date_added": "Dec 27"
+    },
+    {
+      "id": "ml-18",
+      "role": "ml",
+      "company": "LinkedIn",
+      "track": "Staff Machine Learning Engineer",
+      "round": "Onsite (Coding, ML Foundations, AI Coding, ML System Design)",
+      "question": "Five-round staff MLE onsite: (1) implement an AlertManager that records alerts of different severities, queries alerts from the last 15 minutes, counts the severity distribution for the current calendar hour, and aggregates the last 15 minutes by minute to find, for each minute, the first later minute with a higher alert volume; (2) logistic regression deep dive (assumptions, MLE, loss and gradient derivation, cross-entropy vs. MSE, behavior on linearly separable data) plus overfitting from high-dimensional sparse feature crosses and what to check, in priority order, when offline metrics improve but the online A/B test does not; (3) with an AI coding agent allowed, benchmark and optimize inference of a character-level language model without changing its output, then apply INT8 quantization to the embedding and evaluate the quality loss; and (4) design a LinkedIn Ads Qualified Lead Optimization system that uses downstream conversion signals from advertisers' CRMs (multi-stage conversion funnel, multi-task learning, delayed feedback, label construction, auction ranking).",
+      "related_guide": "https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/linkedin-staff-machine-learning-engineer-interview-experience-five-onsite-rounds-rejected-after-a-chaotic-system-design",
+      "source_title": "LinkedIn Staff Machine Learning Engineer Interview Experience: Five Onsite Rounds, Rejected After a Chaotic System Design | PracHub",
+      "date_added": "Dec 28"
     }
   ]
 }
