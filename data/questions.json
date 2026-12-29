@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -241,6 +241,32 @@
       "source_url": "https://prachub.com/interview-experiences/linkedin-staff-machine-learning-engineer-interview-experience-five-onsite-rounds-rejected-after-a-chaotic-system-design",
       "source_title": "LinkedIn Staff Machine Learning Engineer Interview Experience: Five Onsite Rounds, Rejected After a Chaotic System Design | PracHub",
       "date_added": "Dec 28"
+    },
+    {
+      "id": "ml-19",
+      "role": "ml",
+      "company": "OpenAI",
+      "track": "Software Engineer (ML Coding)",
+      "round": "Phone Screen (ML Coding)",
+      "question": "60-minute ML coding screen: you get starter code for a small transformer with four planted bugs (e.g., the attention output wrongly returns v, the attention mask does not add -inf, the position embedding is never initialized, plus a bug around the loss); debug it, then implement KV cache decoding by hooking a provided KV cache interface into the model.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/openai-ml-interview/",
+      "related_guide_match": "company+role",
+      "source_url": "https://prachub.com/interview-experiences/openai-software-engineer-interview-experience-60-minute-ml-coding-screen-with-transformer-debug-and-kv-cache",
+      "source_title": "OpenAI Software Engineer Interview Experience: 60-Minute ML Coding Screen with Transformer Debug and KV Cache | PracHub",
+      "date_added": "Dec 29"
+    },
+    {
+      "id": "ml-20",
+      "role": "ml",
+      "company": "CoreWeave",
+      "track": "Software Engineer (Inference)",
+      "round": "Technical Interview (ML Inference, No Coding)",
+      "question": "One-hour inference-team interview: after upgrading production to a new vLLM version, customers report worse performance the next day - which metrics do you check, and how do you reproduce and compare? Follow-ups: TTFT is unchanged but whole requests take longer, traffic, token counts and KV cache metrics (utilization, prefix cache hit rate, evictions) are unchanged - what next; how would you benchmark and profile the old and new engines side by side and read the PyTorch Profiler GPU traces when individual kernel timings look the same? Prep topics included GPU kernel compute- vs. memory-bound optimization, Tensor Core matmul estimates, FP8 vs. BF16 attention, validating FP8 quantization of a 70B model, million-token attention, and softmax stability.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/coreweave-software-engineer-interview-experience-a-vllm-slowdown-and-the-gaps-between-tokens",
+      "source_title": "CoreWeave Software Engineer Interview Experience: A vLLM Slowdown and the Gaps Between Tokens | PracHub",
+      "date_added": "Dec 29"
     }
   ]
 }
