@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -267,6 +267,19 @@
       "source_url": "https://prachub.com/interview-experiences/coreweave-software-engineer-interview-experience-a-vllm-slowdown-and-the-gaps-between-tokens",
       "source_title": "CoreWeave Software Engineer Interview Experience: A vLLM Slowdown and the Gaps Between Tokens | PracHub",
       "date_added": "Dec 29"
+    },
+    {
+      "id": "ml-21",
+      "role": "ml",
+      "company": "OuterSignal",
+      "track": "Machine Learning Engineer",
+      "round": "Technical Screen",
+      "question": "Round 1 screen for an engineering-heavy MLE role: besides SFT, have you worked on RLVR / GRPO, and what interesting reward hacking did you run into during post-training; walk through your most insightful retrieval / ranking project; which recommender architecture do you prefer or commonly use (e.g., two-tower), and what is the ratio of deep learning to traditional ML on your team; describe your stack - which databases you use, which continuous training and evaluation services and pipelines you built or needed to understand, your training and inference infra, GPUs and cloud provider, and whether you do inference engineering yourselves or have a dedicated team.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/outersignal-machine-learning-engineer-interview-experience-round-1-questions-on-post-training-and-recommender-systems",
+      "source_title": "Outersignal Machine Learning Engineer Interview Experience: Round 1 Questions on Post-training and Recommender Systems | PracHub",
+      "date_added": "Dec 30"
     }
   ]
 }
