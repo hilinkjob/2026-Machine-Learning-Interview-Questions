@@ -262,8 +262,8 @@
       "track": "Software Engineer (Inference)",
       "round": "Technical Interview (ML Inference, No Coding)",
       "question": "One-hour inference-team interview: after upgrading production to a new vLLM version, customers report worse performance the next day - which metrics do you check, and how do you reproduce and compare? Follow-ups: TTFT is unchanged but whole requests take longer, traffic, token counts and KV cache metrics (utilization, prefix cache hit rate, evictions) are unchanged - what next; how would you benchmark and profile the old and new engines side by side and read the PyTorch Profiler GPU traces when individual kernel timings look the same? Prep topics included GPU kernel compute- vs. memory-bound optimization, Tensor Core matmul estimates, FP8 vs. BF16 attention, validating FP8 quantization of a 70B model, million-token attention, and softmax stability.",
-      "related_guide": null,
-      "related_guide_match": null,
+      "related_guide": "https://www.linkjob.ai/interview-questions/nvidia-deep-learning-interview/",
+      "related_guide_match": "topic (deep learning / GPU guide)",
       "source_url": "https://prachub.com/interview-experiences/coreweave-software-engineer-interview-experience-a-vllm-slowdown-and-the-gaps-between-tokens",
       "source_title": "CoreWeave Software Engineer Interview Experience: A vLLM Slowdown and the Gaps Between Tokens | PracHub",
       "date_added": "Dec 29"
@@ -275,10 +275,23 @@
       "track": "Machine Learning Engineer",
       "round": "Technical Screen",
       "question": "Round 1 screen for an engineering-heavy MLE role: besides SFT, have you worked on RLVR / GRPO, and what interesting reward hacking did you run into during post-training; walk through your most insightful retrieval / ranking project; which recommender architecture do you prefer or commonly use (e.g., two-tower), and what is the ratio of deep learning to traditional ML on your team; describe your stack - which databases you use, which continuous training and evaluation services and pipelines you built or needed to understand, your training and inference infra, GPUs and cloud provider, and whether you do inference engineering yourselves or have a dedicated team.",
-      "related_guide": null,
-      "related_guide_match": null,
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+      "related_guide_match": "role (ML engineer guide)",
       "source_url": "https://prachub.com/interview-experiences/outersignal-machine-learning-engineer-interview-experience-round-1-questions-on-post-training-and-recommender-systems",
       "source_title": "Outersignal Machine Learning Engineer Interview Experience: Round 1 Questions on Post-training and Recommender Systems | PracHub",
+      "date_added": "Dec 30"
+    },
+    {
+      "id": "ml-22",
+      "role": "ml",
+      "company": "LinkedIn",
+      "track": "Senior Machine Learning Engineer (Software Engineer - AI)",
+      "round": "Onsite",
+      "question": "Five one-hour onsite rounds: (1) AI coding: a harder version of LeetCode 1478 - partition one-dimensional points to minimize the mean squared (L2) distance, which needs DP plus prefix sums and prefix sums of squares, and prove to the interviewer why L2 distance requires the mean rather than the median; follow-up: a simpler approach if the solution does not have to be optimal (k-means clustering); (2) an easy-to-medium coding question; (3) recommendation system design covering retrieval, ranking, features, samples, and offline/online metrics; (4) behavioral / manager round with resume project questions; (5) AI fundamentals on decision trees and neural networks. The phone screen was LeetCode 21 (merge two sorted lists) plus ML fundamentals such as overfitting/underfitting, dropout, and regularization.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/linkedin-senior-machine-learning-engineer-interview-experience-five-onsite-rounds-and-an-offer",
+      "source_title": "LinkedIn Senior Machine Learning Engineer Interview Experience — Five Onsite Rounds and an Offer | PracHub",
       "date_added": "Dec 30"
     }
   ]
