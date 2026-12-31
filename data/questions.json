@@ -306,6 +306,32 @@
       "source_url": "https://prachub.com/interview-experiences/roblox-intern-applied-scientist-interview-experience-pandas-groupby-and-a-kaggle-style-regression-task",
       "source_title": "Roblox Intern Applied Scientist Interview Experience: Pandas Groupby and a Kaggle-Style Regression Task | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "ml-24",
+      "role": "ml",
+      "company": "Yahoo",
+      "track": "Research Scientist",
+      "round": "Hiring Manager Screen + Five-Round Onsite",
+      "question": "Hiring manager screen: project deep dive plus standard ML, deep learning and LLM theory questions. Onsite: (1) cross-functional: why this company and role, and your most impactful project; (2) ML coding with no AI allowed: hand-write cosine similarity between document embeddings and compute mean average precision @K; (3) ML system design: design Yahoo Search end to end; (4) NLP: how would you use LLMs to improve Yahoo Search? (5) hiring manager: design an LLM-based Yahoo Search at the system level - the interface, how you know users are satisfied, how you collect data, and how you understand the user's real query intent.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+      "related_guide_match": "role (ML engineer guide)",
+      "source_url": "https://prachub.com/interview-experiences/yahoo-research-scientist-interview-experience-five-onsite-rounds-on-improving-yahoo-search-no-offer",
+      "source_title": "Yahoo Research Scientist Interview Experience: Five Onsite Rounds on Improving Yahoo Search, No Offer | PracHub",
+      "date_added": "Dec 31"
+    },
+    {
+      "id": "ml-25",
+      "role": "ml",
+      "company": "Baseten",
+      "track": "Research Scientist (Post-Training)",
+      "round": "Phone Screen",
+      "question": "LLM routing: a small model has 80% accuracy at 1 unit per query and a large model has 95% accuracy at 10 units; reach at least 90% overall accuracy at minimum cost. (1) With a random router, what probability should go to the large model, and what is the minimum expected cost per query? (2) What is unrealistic about those assumptions, and why might a model's overall accuracy not reflect its performance on individual queries? (3) Design an ML model to replace the random router for single-turn queries: features, algorithm, prediction target, and how predictions become routing decisions. (4) How would you build inference cost into routing and choose the probability threshold so the learned router still hits 90% accuracy at minimum cost? (5) How would you extend the router to multi-turn conversations, and what new information and challenges arise?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+      "related_guide_match": "role (ML engineer guide)",
+      "source_url": "https://prachub.com/interview-experiences/baseten-research-scientist-interview-experience-a-45-minute-phone-screen-on-llm-routing-rejected",
+      "source_title": "Baseten Research Scientist Interview Experience: A 45-Minute Phone Screen on LLM Routing, Rejected | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
