@@ -293,6 +293,19 @@
       "source_url": "https://prachub.com/interview-experiences/linkedin-senior-machine-learning-engineer-interview-experience-five-onsite-rounds-and-an-offer",
       "source_title": "LinkedIn Senior Machine Learning Engineer Interview Experience — Five Onsite Rounds and an Offer | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "ml-23",
+      "role": "ml",
+      "company": "Roblox",
+      "track": "Applied Scientist Intern",
+      "round": "Technical Screen (Data Analysis + Modeling)",
+      "question": "After an HR screen that focused on how well your research direction matches the company, the first technical round was hands-on data work in Python: (1) given a CSV file, use pandas to filter by date, group by, and compute statistics such as averages; (2) a regression modeling task similar to Kaggle house-price prediction, with free choice of model - process the data, train a model, and output predictions in the required format for submission.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/roblox-software-engineer-interview/",
+      "related_guide_match": "company (Roblox interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/roblox-intern-applied-scientist-interview-experience-pandas-groupby-and-a-kaggle-style-regression-task",
+      "source_title": "Roblox Intern Applied Scientist Interview Experience: Pandas Groupby and a Kaggle-Style Regression Task | PracHub",
+      "date_added": "Dec 30"
     }
   ]
 }
