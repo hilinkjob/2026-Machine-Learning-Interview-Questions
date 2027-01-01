@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -332,6 +332,19 @@
       "source_url": "https://prachub.com/interview-experiences/baseten-research-scientist-interview-experience-a-45-minute-phone-screen-on-llm-routing-rejected",
       "source_title": "Baseten Research Scientist Interview Experience: A 45-Minute Phone Screen on LLM Routing, Rejected | PracHub",
       "date_added": "Dec 31"
+    },
+    {
+      "id": "ml-26",
+      "role": "ml",
+      "company": "ByteDance (TikTok USDS)",
+      "track": "Machine Learning Engineer",
+      "round": "Onsite",
+      "question": "Describe the most complex modeling project you've worked on; write loss functions from scratch: derive binary cross-entropy via maximum likelihood, write logistic loss with the sigmoid, and explain the difference between logistic loss and cross-entropy; then implement a transformer from scratch, including the attention function, and explain how attention is structured (Q @ K.T and onward).",
+      "related_guide": "https://www.linkjob.ai/interview-questions/tiktok-interview-process/",
+      "related_guide_match": "company (TikTok interview process guide)",
+      "source_url": "https://prachub.com/interview-experiences/bytedance-machine-learning-engineer-interview-experience-at-tiktok-usds-i-got-interrupted-for-coding-then-for-explaining-attention",
+      "source_title": "ByteDance Machine Learning Engineer Interview Experience: At TikTok USDS I Got Interrupted for Coding, Then for Explaining Attention | PracHub",
+      "date_added": "Jan 1"
     }
   ]
 }
