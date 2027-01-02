@@ -345,6 +345,19 @@
       "source_url": "https://prachub.com/interview-experiences/bytedance-machine-learning-engineer-interview-experience-at-tiktok-usds-i-got-interrupted-for-coding-then-for-explaining-attention",
       "source_title": "ByteDance Machine Learning Engineer Interview Experience: At TikTok USDS I Got Interrupted for Coding, Then for Explaining Attention | PracHub",
       "date_added": "Jan 1"
+    },
+    {
+      "id": "ml-27",
+      "role": "ml",
+      "company": "Decagon",
+      "track": "Machine Learning Engineer",
+      "round": "System Design Screen + Fine-Tuning Take-Home + Onsite",
+      "question": "System design screen: design a RAG system in a shared doc and discuss extensions, and explain the difference between RL and SFT. Take-home: fine-tune a model on the company's dataset with both full-parameter and partial-parameter tuning (AI allowed, GPUs provided), then present it in 30 minutes. Onsite: (1) whiteboard a post-training system that supports both SFT and RL: how do you schedule both on a shared GPU pool and split GPUs between them, how do you design async infrastructure, what is KL divergence and forward vs. reverse KL, and how do Adam and SGD work; (2) behavioral: how you explore and narrow down research directions, plus sketch how you would train a TTS model, including the loss and data; (3) 75-minute AI coding: build an AI gateway router backend optimized for latency and concurrency, then discuss scaling it in production and reliability vs. performance tradeoffs.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+      "related_guide_match": "role (ML engineer guide)",
+      "source_url": "https://prachub.com/interview-experiences/decagon-machine-learning-engineer-interview-experience-rejected-after-a-fine-tuning-take-home-and-three-onsite-rounds",
+      "source_title": "Decagon Machine Learning Engineer Interview Experience: Rejected After a Fine-Tuning Take-Home and Three Onsite Rounds | PracHub",
+      "date_added": "Jan 1"
     }
   ]
 }
