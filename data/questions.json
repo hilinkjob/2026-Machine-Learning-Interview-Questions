@@ -1,6 +1,6 @@
 {
   "repo": "Daily Machine Learning Interview Questions by Linkjob.ai",
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "roles": {
     "ml": {
       "name": "Machine Learning & AI (ML)",
@@ -358,6 +358,19 @@
       "source_url": "https://prachub.com/interview-experiences/decagon-machine-learning-engineer-interview-experience-rejected-after-a-fine-tuning-take-home-and-three-onsite-rounds",
       "source_title": "Decagon Machine Learning Engineer Interview Experience: Rejected After a Fine-Tuning Take-Home and Three Onsite Rounds | PracHub",
       "date_added": "Jan 1"
+    },
+    {
+      "id": "ml-28",
+      "role": "ml",
+      "company": "OpenAI",
+      "track": "Machine Learning Engineer",
+      "round": "Technical Screen (Two ML Coding Questions)",
+      "question": "Two ML coding questions. (1) Prefix matrix product (75 min, four parts): write an in-place forward pass with your own test cases, explain why autograd does not work with it and write an out-of-place version; write the backward pass; adapt a provided generic Hillis-Steele (HS) scan to implement a parallel forward pass (the supplied scan uses a for loop where a batched matrix multiplication belongs, so watch tensor shapes and the stack dimension); then use the generic scan to implement the backward pass, with a combine operation that relies on associativity. (2) Streaming entropy (60 min, four parts): a regular forward pass, a numerically stable forward pass, an online forward pass, and an online stable forward pass that must be single-pass.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/openai-ml-interview/",
+      "related_guide_match": "company (OpenAI ML interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/openai-machine-learning-engineer-interview-experience-prefix-matrix-products-and-streaming-entropy",
+      "source_title": "OpenAI Machine Learning Engineer Interview Experience: Prefix Matrix Products and Streaming Entropy | PracHub",
+      "date_added": "Jan 2"
     }
   ]
 }
